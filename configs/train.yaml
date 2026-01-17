@@ -1,0 +1,11 @@
+
+model: yolov8n.pt
+epochs: 10
+batch: 16
+imgsz: 640
+project: runs/train
+name: logo_detector
+optimizer: Adam
+lr0: 0.001
+patience: 10
+workers: 4
